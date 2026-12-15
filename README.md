@@ -1,16 +1,75 @@
-# React + Vite
+# Portfolio 2.0
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal developer portfolio built with **React**, **Vite**, **Tailwind CSS**, and **React Router**.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Framework:** [React 19](https://react.dev/)
+- **Build Tool:** [Vite](https://vite.dev/)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **Routing:** [React Router](https://reactrouter.com/)
+- **Icons:** [Lucide React](https://lucide.dev/)
 
-## React Compiler
+## Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```text
+src/
+├── Layout/
+│   ├── MainLayout.jsx   # Shared page shell (Navbar, Outlet, Footer)
+│   ├── Navbar.jsx       # Site navigation
+│   └── Footer.jsx       # Site footer
+├── Pages/
+│   ├── Home.jsx         # Landing page
+│   ├── About.jsx        # About me & skills
+│   ├── Projects.jsx     # Featured projects
+│   └── Contact.jsx      # Contact information / form
+├── assets/              # Static images and SVGs
+├── App.jsx              # Root component with RouterProvider
+├── router.jsx           # Application routes
+├── index.css            # Tailwind CSS entry
+└── main.jsx             # React DOM entry point
+```
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (LTS recommended)
+- npm
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/[your-username]/[your-repo].git
+
+# Navigate into the project directory
+cd "Portfolio 2.0"
+
+# Install dependencies
+npm install
+```
+
+### Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Starts the local development server with HMR |
+| `npm run build` | Builds the app for production into `dist/` |
+| `npm run preview` | Locally previews the production build |
+| `npm run lint` | Runs ESLint across the project |
+
+## Features (Planned / In Progress)
+
+- [ ] Responsive navigation bar and footer
+- [ ] Home hero section
+- [ ] About page with bio and tech stack
+- [ ] Projects showcase with live/repo links
+- [ ] Contact page
+- [ ] Custom 404 page
+
+## Author
+
+**[Your Name]**
+- GitHub: [@your-username](https://github.com/your-username)
+- LinkedIn: [Your Name](https://linkedin.com/in/your-profile)
