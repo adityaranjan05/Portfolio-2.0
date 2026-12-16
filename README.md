@@ -70,6 +70,6 @@ npm install
 
 ## Author
 
-**[Your Name]**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [Your Name](https://linkedin.com/in/your-profile)
+**[Aditya Ranjan Sinha]**
+- GitHub: [@adityaranjan05](https://github.com/adityaranjan05)
+- LinkedIn: [Aditya Ranjan Sinha](https://linkedin.com/in/adityaranjansinha)
