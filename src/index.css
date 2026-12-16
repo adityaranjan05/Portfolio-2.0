@@ -1,1 +1,44 @@
 @import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", serif;
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-hand: "Caveat", cursive;
+}
+
+.font-display { font-variation-settings: "SOFT" 100, "WONK" 1; }
+
+body {
+  background-color: #000;
+  background-image:
+    linear-gradient(to right, rgba(143, 211, 244, 0.10) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(143, 211, 244, 0.10) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+
+/* graph fades in when the page loads */
+.react-activity-calendar {
+  animation: cal-fade 0.8s ease;
+}
+@keyframes cal-fade {
+  from { opacity: 0; transform: translateY(12px); }
+}
+
+/* each day grows slightly when you hover it */
+.react-activity-calendar rect {
+  transition: transform 0.15s ease, stroke 0.15s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.react-activity-calendar rect:hover {
+  transform: scale(1.2);
+  stroke: #FF7A1A;
+  stroke-width: 1.5px;
+}
+
+/* respect people who turn animations off */
+@media (prefers-reduced-motion: reduce) {
+  .react-activity-calendar { animation: none; }
+  .react-activity-calendar rect { transition: none; }
+}
