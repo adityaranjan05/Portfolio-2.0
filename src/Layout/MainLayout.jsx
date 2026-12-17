@@ -4,9 +4,9 @@ import { Outlet } from "react-router";
 
 function MainLayout () {
   return (
-    <div>
+    <div className="selection:bg-cyan-500/40 selection:text-white">
       <Navbar />
-      <main>
+      <main className="flex justify-center">
         <Outlet />
       </main>
       <Footer />
